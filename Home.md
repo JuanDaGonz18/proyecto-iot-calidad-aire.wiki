@@ -2,7 +2,7 @@
 
 ## Contenido
 - [Introducción](1.Introducción)
-- [Objetivos](2.Objetivos)
+- [Objetivos](2.-Objetivos)
 - [Arquitectura del sistema](3.Arquitectura-del-sistema)
 - [Materiales](4.Materiales)
 - [Conexiones (pinout)](5.Conexiones)
