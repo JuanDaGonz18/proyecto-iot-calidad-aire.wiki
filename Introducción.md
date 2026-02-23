@@ -1,0 +1,9 @@
+# Introducción
+
+La calidad del aire es un factor fundamental para la salud humana y el bienestar de las personas. La exposición constante a contaminantes atmosféricos como el material particulado fino (PM2.5) y ciertos gases puede generar problemas respiratorios, cardiovasculares y afectar la calidad de vida, especialmente en entornos urbanos e industriales.
+
+En este proyecto se desarrolla un sistema de monitoreo de calidad del aire basado en tecnologías de Internet de las Cosas (IoT), cuyo objetivo es medir de manera continua la presencia de material particulado y gases contaminantes en el ambiente, así como variables ambientales que influyen en la interpretación de los datos, como la temperatura y la humedad.
+
+El sistema utiliza un microcontrolador ESP32 como unidad central de procesamiento, al cual se conectan sensores especializados: un sensor de partículas PMS5003 para la medición de PM1.0, PM2.5 y PM10; un sensor MQ-135 para la detección de gases contaminantes; y un sensor BME280 para la medición de temperatura, humedad y presión atmosférica. La información recolectada es procesada mediante una lógica de fusión de datos que permite clasificar la calidad del aire en distintos estados (normal, pre-alerta y alerta).
+
+Finalmente, el sistema presenta los datos al usuario mediante una interfaz visual con un display OLED y alertas visuales y sonoras, permitiendo una interpretación rápida del estado del ambiente. Este proyecto busca demostrar la aplicación práctica de sistemas IoT en el monitoreo ambiental, combinando sensores, procesamiento de datos y visualización de información en tiempo real.
