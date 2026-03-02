@@ -22,11 +22,12 @@ El proyecto fue desarrollado de manera colaborativa por un equipo de tres integr
   - Apoyo en el montaje físico del prototipo.  
   - Ajustes finales para coherencia de datos entre sensores.  
 
-- **Jamie Andrés Olarte Ávila:**  
+- **Jaime Andrés Olarte Ávila:**  
   **Rol:** Diseño  
   **Responsabilidades:**  
   - Propuesta de diseño base para la carcasa del dispositivo.  
-  - Aportes conceptuales al diseño físico del prototipo.  
+  - Aportes conceptuales al diseño físico del prototipo.
+  - Edición y subida del video explicativo.
 
 ## Metodología de trabajo
 
