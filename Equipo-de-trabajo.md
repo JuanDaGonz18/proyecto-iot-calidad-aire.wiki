@@ -1,39 +1,42 @@
 # Equipo de trabajo
 
-El proyecto fue desarrollado de manera colaborativa por un equipo de tres integrantes, con una distribución de roles que permitió avanzar en paralelo en las diferentes áreas del sistema IoT (hardware, software y documentación).
+El proyecto fue desarrollado de manera colaborativa por un equipo de tres integrantes, con una distribución de roles clara para cubrir hardware, software y documentación del sistema IoT.
 
 ## Integrantes
 
-- **Jamie Andrés Olarte Ávila:**  
-  **Rol:** Hardware e integración de sensores  
-  **Responsabilidades:**  
-  - Conexión de sensores (PMS5003, MQ-135, BME280) al ESP32.  
-  - Verificación de niveles de alimentación y cableado.  
-  - Montaje del prototipo en protoboard y pruebas de conexión.  
-
 - **Jorge Luis Alarcón Istúriz:**  
-  **Rol:** Desarrollo de software y adquisición de datos  
+  **Rol:** Hardware e integración del sistema  
   **Responsabilidades:**  
-  - Implementación de la lectura de sensores (UART, I2C y ADC).  
-  - Integración de librerías necesarias.  
-  - Envío de datos al display OLED y a la consola serial para depuración.  
+  - Conexión de los sensores MQ-135 y BME280 al ESP32.  
+  - Cableado general del ESP32 y verificación de niveles de alimentación.  
+  - Montaje completo del prototipo en protoboard.  
+  - Pruebas físicas de funcionamiento del sistema.  
+  - Apoyo en la integración general del hardware.  
 
 - **Juan David González Rubio:**  
-  **Rol:** Lógica de fusión de datos y documentación  
+  **Rol:** Integración de PMS5003, documentación y apoyo en montaje  
   **Responsabilidades:**  
-  - Definición de los umbrales y reglas de decisión para la clasificación del estado del aire.  
-  - Implementación del sistema de alertas (LEDs y buzzer).  
-  - Redacción y mantenimiento de la documentación del proyecto en la Wiki.  
+  - Conexión e integración del sensor PMS5003 por UART al ESP32.  
+  - Configuración del display OLED y verificación de lecturas en pantalla.  
+  - Organización y redacción de la Wiki del proyecto.  
+  - Apoyo en el montaje físico del prototipo.  
+  - Ajustes finales para coherencia de datos entre sensores.  
+
+- **Jamie Andrés Olarte Ávila:**  
+  **Rol:** Diseño  
+  **Responsabilidades:**  
+  - Propuesta de diseño base para la carcasa del dispositivo.  
+  - Aportes conceptuales al diseño físico del prototipo.  
 
 ## Metodología de trabajo
 
-- Trabajo colaborativo mediante el repositorio en GitHub.  
-- Asignación clara de tareas para evitar duplicación de trabajo.  
-- Revisión cruzada del trabajo realizado por cada integrante.  
-- Actualización periódica de la Wiki del proyecto para documentar avances.
+- Trabajo colaborativo mediante repositorio en GitHub.  
+- Asignación de tareas por integrante para evitar duplicación de esfuerzos.  
+- Integración presencial para pruebas de hardware y validación del sistema.  
+- Documentación continua de avances en la Wiki del proyecto.  
 
 ## Compromisos del equipo
 
-- Mantener el repositorio actualizado con el código funcional.  
-- Documentar correctamente los cambios relevantes en la Wiki.  
-- Validar el sistema una vez se realicen las pruebas experimentales.  
+- Mantener el repositorio actualizado con versiones funcionales del firmware.  
+- Documentar cambios relevantes y evidencias de pruebas en la Wiki.  
+- Validar el funcionamiento del sistema en escenarios reales de prueba.
