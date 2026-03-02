@@ -136,3 +136,81 @@ No se presentaron inconvenientes durante la reunión.
 ## 9. Responsable del acta
 
 **Juan David González**
+
+
+---
+
+# Acta de Reunión #3 – Integración presencial del sistema
+
+**Fecha:** 27/02/2026  
+**Hora:** 2:00 p.m. – 4:00 p.m.  
+**Modalidad:** Reunión presencial  
+**Lugar:** Universidad / Salón de trabajo  
+**Asistentes:**  
+- Jorge Luis Alarcón Istúriz  
+- Juan David González Rubio  
+
+
+## 1. Objetivo de la reunión
+
+Realizar la integración final de los sensores del sistema IoT de calidad del aire, validar lecturas reales y avanzar en el diseño físico del prototipo.
+
+
+## 2. Actividades realizadas
+
+- Conexión física del sensor PMS5003 al ESP32.  
+- Configuración final del display OLED.  
+- Ajustes en la lectura del BME280 para obtener valores coherentes de temperatura, humedad y presión.  
+- Verificación de funcionamiento del sensor MQ-135.  
+- Pruebas básicas de lectura con los tres sensores funcionando en conjunto.  
+- Diseño de un modelo base para la carcasa del dispositivo.  
+- Discusión y ajuste del diseño físico del prototipo para una mejor distribución de componentes.  
+
+
+## 3. Resultados obtenidos
+
+- El sensor PMS5003 quedó correctamente conectado y operativo.  
+- El display muestra los datos de forma clara y estable.  
+- Las lecturas de los sensores fueron coherentes entre sí.  
+- Se definió una primera versión del diseño de la carcasa del dispositivo.  
+
+
+## 4. Aportes del equipo
+
+**Juan David González Rubio**  
+- Conectó el sensor PMS5003.  
+- Configuró el display OLED.  
+- Ajustó la lectura de los sensores para mejorar la coherencia de los datos.  
+
+**Jorge Luis Alarcón Istúriz**  
+- Apoyó el proceso de conexión y validación de sensores.  
+- Propuso ideas para la distribución física de los componentes en la carcasa.  
+- Participó en el diseño del modelo base de la carcasa.  
+
+
+## 5. Acuerdos
+
+- Continuar ajustando umbrales del sistema según las pruebas reales.  
+- Avanzar en la construcción física de la carcasa del prototipo.  
+- Documentar el proceso con fotografías para la wiki del proyecto.  
+
+
+## 6. Evidencias a documentar
+
+- Fotos de la conexión final de los sensores.  
+- Fotos del prototipo armado.  
+- Capturas del monitor serial con lecturas reales.  
+- Bocetos o modelos del diseño de la carcasa.  
+
+
+## 7. Próximos pasos
+
+- Construcción de la carcasa definitiva.  
+- Pruebas en ambientes reales (interior y exterior).  
+- Ajuste fino de la lógica de clasificación de calidad del aire.  
+- Actualizar la wiki con los avances finales.  
+
+
+## 8. Responsable del acta
+
+**Juan David González Rubio**
